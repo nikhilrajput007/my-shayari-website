@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sad Shayari by Nikhil Rajput</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #4b6cb7, #182848); /* Blue-gray gradient for a melancholic feel */
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 50px;
+            margin-bottom: 50px;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #FFD700;
+            text-shadow: 2px 2px 10px #000000;
+        }
+
+        header h2 {
+            font-size: 1.5rem;
+            color: #FFD700;
+            margin-bottom: 20px;
+        }
+
+        .content {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            color: #FFD700;
+            margin-bottom: 30px;
+        }
+
+        .content p {
+            line-height: 1.6;
+        }
+
+        .shayari-container {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            margin: 0 auto;
+            font-size: 1.5rem;
+            height: 300px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .shayari {
+            display: none;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            color: #FFD700;
+        }
+
+        .back-btn, .next-btn {
+            background-color: #ff6347;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.3rem;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(255, 99, 71, 0.3);
+        }
+
+        .back-btn:hover, .next-btn:hover {
+            background-color: #feb47b;
+            box-shadow: 0 5px 20px rgba(255, 99, 71, 0.5);
+        }
+
+        .emoji {
+            font-size: 2rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sad Shayari by Nikhil Rajput 💔</h1>
+        <h2>First-Year Student - Exploring Emotions Through Words ✍️</h2>
+    </header>
+
+    <div class="content">
+        <p>Hello, I'm <strong>Nikhil Rajput</strong>, a first-year student who expresses his feelings through poetry, especially when emotions feel too intense to handle. Sometimes, the best way to get through tough times is to share the pain in words. I hope these shayaris resonate with you as they do with me. 🥀</p>
+        <p>Scroll through and feel the words, one at a time. Tap the "Next Shayari" button to explore more. 🌙</p>
+    </div>
+
+    <div class="shayari-container">
+        <!-- Sad Shayari content -->
+        <div class="shayari">Kehna to chahta hu tujhe mere dil ki baat,<br>
+           Magar lagta hai ki tere dil me koi aur to nhi.<br>
+           Agar na bhi ho tumhare dil me koi aur,<br>
+           Phir bhi lagta hai dar is baat ka ki tum Durr<br>
+           Ho jaogi mujhase, quki ham etne khas bhi to nhi ki,<br>
+           Dil me bas Jaye apke kahi..</div>
+
+        <div class="shayari">Tu bas haan kar de, saath tere jee lenge,<br>
+           Tere saath sapno ke nayi duniya buni lenge.<br>
+           Mere jazbaat hain saaf, tujhe bas yeh samajhna hai,<br>
+           Dil ka har raaz ab sirf tujhe hi kehna hai.</div>
+
+        <div class="shayari">Kehudu tujhase ki main bas tujhe chahta hu to kya man jaogi ...<br>
+           Agar nhi mani to pachtaogi,<br>
+           Que ki mere jesa ladka aur kahi bhi nhi paogi...</div>
+
+        <div class="shayari">Main tumhe chahu, aur vapas tu mujhe chaho, ye zaruri to nahi,<br>
+           Mohabbat meri bas tu hai, Teri bhi mehi rahu ye jaruri to nhi.<br>
+           Bas tum khush raho, chahe mere sang ya alag,<br>
+           Kyunki pyaar mein jeet har baar meri ho ye jaruri to nahi.</div>
+
+        <div class="shayari">Kehna to chahta hu tujhe mere dil ki baat,<br>
+           Par khayal aata hai ki kahin tum samajh na pao.<br>
+           Meri khamoshi ki wajah sirf tum ho, jo mere dil mein bas jaate ho,<br>
+           Aur dar hai ki agar kaha, to tum door ho jaate ho.</div>
+    </div>
+
+    <a href="index.html" class="back-btn">Back to Home 🏡</a>
+    <button class="next-btn">Next Shayari 💭</button>
+
+    <script>
+        let shayaris = document.querySelectorAll('.shayari');
+        let currentIndex = 0;
+
+        // Function to show the next shayari
+        function showNextShayari() {
+            // Hide the current shayari
+            shayaris[currentIndex].style.display = 'none';
+
+            // Increment the index to show the next shayari
+            currentIndex = (currentIndex + 1) % shayaris.length;
+
+            // Display the next shayari with fade-in effect
+            shayaris[currentIndex].style.display = 'block';
+            shayaris[currentIndex].style.opacity = '1';
+        }
+
+        // Initially display the first shayari
+        shayaris[currentIndex].style.display = 'block';
+        shayaris[currentIndex].style.opacity = '1';
+
+        // Add event listener to the "Next Shayari" button
+        document.querySelector('.next-btn').addEventListener('click', showNextShayari);
+    </script>
+
+</body>
+</html>
